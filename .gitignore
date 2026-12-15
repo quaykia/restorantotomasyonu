@@ -1,0 +1,13 @@
+# Visual Studio & .NET Derleme Klasörleri
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+
+# Yerel Veritabanı Dosyaları
+*.mdf
+*.ldf

@@ -1,5 +1,3 @@
-# restorantotomasyonu
-C# Windows Forms ve Microsoft SQL Server kullanılarak geliştirilmiş; canlı mutfak ekranı, sipariş takibi, menü yönetimi ve ciro analiz paneli sunan Restoran Satış Noktası (POS) otomasyonu.
 # Restoran Satış Noktası (POS) ve Mutfak Yönetim Sistemi
 
 Restoran, kafe ve yiyecek-içecek işletmelerinin kasa satışlarını, mutfak hazırlık süreçlerini ve günlük ciro analizlerini tek bir masaüstü uygulaması üzerinden yönetebilmesi amacıyla **C# Windows Forms** ve **Microsoft SQL Server** kullanılarak geliştirilmiş bir otomasyon sistemidir.
@@ -48,4 +46,4 @@ Uygulama arka planda ilişkisel veritabanı kurallarına uygun olarak tasarlanm�
 
 1. **Projeyi Bilgisayarınıza İndirin:**
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/REPO_ADIN.git](https://github.com/KULLANICI_ADIN/REPO_ADIN.git)
+   git clone https://github.com/quaykia/restorantotomasyonu
